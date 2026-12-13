@@ -52,6 +52,36 @@
             bindings = <&kp LC(V)>;
             key-positions = <12 13>;
         };
+
+        win {
+            bindings = <&kp LEFT_GUI>;
+            key-positions = <10 11>;
+        };
+
+        que {
+            bindings = <&kp QUESTION>;
+            key-positions = <1 2>;
+        };
+
+        ex {
+            bindings = <&kp EXCLAMATION>;
+            key-positions = <2 3>;
+        };
+
+        lef {
+            bindings = <&kp LEFT_PARENTHESIS>;
+            key-positions = <21 22>;
+        };
+
+        rig {
+            bindings = <&kp RIGHT_PARENTHESIS>;
+            key-positions = <22 23>;
+        };
+
+        wa {
+            bindings = <&kp TILDE>;
+            key-positions = <23 24>;
+        };
     };
 
     keymap {
@@ -65,10 +95,10 @@
             //                          | bksp    | NUM     | SPC |   | ENT | RSE     | ALT     |
 
             bindings = <
-               &kp Q           &ht LC(W) W  &kp E                   &kp R                  &ht LC(T) T      &kp Y        &kp U        &kp I      &kp O    &kp P
-               &ht LEFT_GUI A  &kp S        &ht LEFT_CONTROL D      &kp F                  &kp G            &kp H        &kp J        &kp K      &kp L    &kp SLASH
-&kp BACKSPACE  &kp Z           &kp X        &kp C                   &ht LA(F4) V           &ht LC(F10) B    &kp N        &kp M        &kp COMMA  &kp DOT  &kp DEL    &ht F2 RIGHT_ALT
-                                            &ht (LEFT_ALT) LA(TAB)  &ht RIGHT_SHIFT ENTER  &lt 2 ENTER      &lt 3 SPACE  &lt 1 SPACE  &kp ESC
+               &kp Q  &ht LC(W) W     &kp E                   &kp R                  &ht LC(T) T      &kp Y        &kp U        &kp I      &kp O    &kp P
+               &kp A  &ht LEFT_ALT S  &ht LEFT_CONTROL D      &kp F                  &kp G            &kp H        &kp J        &kp K      &kp L    &kp SLASH
+&kp BACKSPACE  &kp Z  &kp X           &kp C                   &ht LA(F4) V           &ht LC(F10) B    &kp N        &kp M        &kp COMMA  &kp DOT  &kp DEL    &ht F2 RIGHT_ALT
+                                      &ht (LEFT_ALT) LA(TAB)  &ht RIGHT_SHIFT ENTER  &lt 2 ENTER      &lt 3 SPACE  &lt 1 SPACE  &kp ESC
             >;
         };
 
