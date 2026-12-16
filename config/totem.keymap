@@ -58,29 +58,69 @@
             key-positions = <10 11>;
         };
 
-        que {
-            bindings = <&kp QUESTION>;
-            key-positions = <1 2>;
+        fe {
+            bindings = <&kp EXCLAMATION>;
+            key-positions = <0 1>;
         };
 
-        ex {
-            bindings = <&kp EXCLAMATION>;
+        go {
+            bindings = <&kp AT_SIGN>;
+            key-positions = <0 1>;
+        };
+
+        sha {
+            bindings = <&kp HASH>;
             key-positions = <2 3>;
         };
 
-        lef {
+        dol {
+            bindings = <&kp DOLLAR>;
+            key-positions = <3 4>;
+        };
+
+        per {
+            bindings = <&kp PERCENT>;
+            key-positions = <5 6>;
+        };
+
+        sm {
+            bindings = <&kp CARET>;
+            key-positions = <6 7>;
+        };
+
+        se {
+            bindings = <&kp AMPERSAND>;
+            key-positions = <7 8>;
+        };
+
+        star {
+            bindings = <&kp ASTERISK>;
+            key-positions = <8 9>;
+        };
+
+        l {
             bindings = <&kp LEFT_PARENTHESIS>;
             key-positions = <21 22>;
         };
 
-        rig {
+        r {
             bindings = <&kp RIGHT_PARENTHESIS>;
             key-positions = <22 23>;
         };
 
-        wa {
-            bindings = <&kp TILDE>;
+        semic {
+            bindings = <&kp SEMICOLON>;
             key-positions = <23 24>;
+        };
+
+        apo {
+            bindings = <&kp SQT>;
+            key-positions = <25 24>;
+        };
+
+        question {
+            bindings = <&kp QUESTION>;
+            key-positions = <14 13>;
         };
     };
 
