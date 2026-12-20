@@ -63,11 +63,6 @@
             key-positions = <0 1>;
         };
 
-        go {
-            bindings = <&kp AT_SIGN>;
-            key-positions = <0 1>;
-        };
-
         sha {
             bindings = <&kp HASH>;
             key-positions = <2 3>;
@@ -139,8 +134,13 @@
         };
 
         ae {
-            bindings = <&kt RIGHT_BRACKET>;
+            bindings = <&kp RIGHT_BRACKET>;
             key-positions = <29 30>;
+        };
+
+        dd {
+            bindings = <&kp AT_SIGN>;
+            key-positions = <1 2>;
         };
     };
 
