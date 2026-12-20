@@ -98,13 +98,13 @@
             key-positions = <8 9>;
         };
 
-        l {
-            bindings = <&kp LEFT_PARENTHESIS>;
+        ap {
+            bindings = <&kp LA(RIGHT_ARROW)>;
             key-positions = <21 22>;
         };
 
-        r {
-            bindings = <&kp RIGHT_PARENTHESIS>;
+        back {
+            bindings = <&kp LA(LEFT)>;
             key-positions = <22 23>;
         };
 
@@ -113,7 +113,7 @@
             key-positions = <23 24>;
         };
 
-        f {
+        til {
             bindings = <&kp TILDE>;
             key-positions = <25 24>;
         };
@@ -121,6 +121,26 @@
         question {
             bindings = <&kp QUESTION>;
             key-positions = <14 13>;
+        };
+
+        ll {
+            bindings = <&kp RIGHT_PARENTHESIS>;
+            key-positions = <17 18>;
+        };
+
+        left {
+            bindings = <&kp LEFT_PARENTHESIS>;
+            key-positions = <16 17>;
+        };
+
+        dae {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <28 29>;
+        };
+
+        ae {
+            bindings = <&kt RIGHT_BRACKET>;
+            key-positions = <29 30>;
         };
     };
 
