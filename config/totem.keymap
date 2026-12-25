@@ -142,6 +142,21 @@
             bindings = <&kp AT_SIGN>;
             key-positions = <1 2>;
         };
+
+        hi {
+            bindings = <&kp MINUS>;
+            key-positions = <31 19>;
+        };
+
+        apo {
+            bindings = <&kp APOS>;
+            key-positions = <15 16>;
+        };
+
+        se {
+            bindings = <&kp SEMI>;
+            key-positions = <26 27>;
+        };
     };
 
     keymap {
